@@ -1,0 +1,12 @@
+{
+  "name": "Frappe HR | Open-Source HRMS & Payroll with Nightly Backups",
+  "short_name": "HRMS",
+  "description": "Frappe HR v16 on ERPNext: payroll, leave, attendance, nightly backups",
+  "category": "Other",
+  "image": "https://raw.githubusercontent.com/frappe/hrms/version-16/hrms/public/images/frappe-hr-logo.svg",
+  "card_desc": "Frappe HR v16 on ERPNext with payroll, leave and attendance, the employee app, automatic migrations and nightly backups to a Railway bucket.",
+  "deploy_marker": "two-workspaces/erpnext",
+  "card_source": "https://github.com/two-workspaces/erpnext",
+  "id": "c4140f20-1050-48ae-bfc6-e6f16b87d8d5",
+  "published": true
+}
