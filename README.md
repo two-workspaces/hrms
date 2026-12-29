@@ -31,7 +31,7 @@ The stack is three pieces: Frappe HR, a private MariaDB, and a Railway bucket fo
 
 ### Implementation Details
 
-**Sign in** at your service's Railway domain as `Administrator` with the `ERPNEXT_ADMIN_PASSWORD` value from the Frappe HR service's Variables tab. The first deploy builds the image and creates the site, so give it about five minutes. The setup wizard then asks for your country, currency, company and fiscal year. Change the password afterwards; the variable is only read on first boot. Employees use the mobile-friendly app at `/hrms`.
+**Sign in** at your service's Railway domain as `Administrator` with the `ERPNEXT_ADMIN_PASSWORD` value from the Frappe HR service's Variables tab. The first deploy builds the image and creates the site, so give it 10 to 20 minutes. The setup wizard then asks for your country, currency, company and fiscal year. Change the password afterwards; the variable is only read on first boot. Employees use the mobile-friendly app at `/hrms`.
 
 **Memory.** About 500 MB for Frappe HR and 350 MB for MariaDB once set up. On plans that give a service less than 2 GB, the template runs 1 web worker (4 threads) and 1 background worker. For more users, raise `ERPNEXT_WEB_WORKERS` and `ERPNEXT_BG_WORKERS`.
 

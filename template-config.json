@@ -93,7 +93,7 @@
      "isOptional": true
     },
     "RAILWAY_HEALTHCHECK_TIMEOUT_SEC": {
-     "defaultValue": "600",
+     "defaultValue": "1800",
      "description": "First boot creates the site before the health check can pass",
      "isOptional": false
     },
